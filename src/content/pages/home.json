@@ -1,0 +1,79 @@
+{
+  "hero": {
+    "kicker": "Hope Arise Community Services",
+    "title": "Where hope rises",
+    "text": "We walk alongside families, seniors and newcomers with food on the table, a listening ear and practical help, so that hard seasons don't have the last word.",
+    "image": "https://images.pexels.com/photos/7879723/pexels-photo-7879723.jpeg",
+    "imageAlt": "A smiling mother and young daughter with natural hair, cheek to cheek",
+    "primary": {
+      "label": "Visit the food bank",
+      "to": "/food-bank"
+    },
+    "secondary": {
+      "label": "Get involved",
+      "to": "/get-involved"
+    },
+    "titleAccent": "with the morning."
+  },
+  "promise": {
+    "heading": "Our promise",
+    "items": [
+      {
+        "title": "Welcome",
+        "text": "Everyone is received with warmth, without judgement."
+      },
+      {
+        "title": "Dignity",
+        "text": "Help is given in a way that honours each person."
+      },
+      {
+        "title": "Together",
+        "text": "Neighbours helping neighbours, with partners beside us."
+      }
+    ]
+  },
+  "food": {
+    "kicker": "Community food bank & pantry",
+    "heading": "A full table, a lighter heart.",
+    "text": "Our food bank and pantry provide groceries, fresh produce and essentials to individuals and families facing hard times. Come as you are: we're glad you came.",
+    "image": "https://images.pexels.com/photos/6590933/pexels-photo-6590933.jpeg",
+    "imageAlt": "Hands passing a box filled with fresh vegetables and groceries",
+    "points": [
+      "Grocery hampers with staples and fresh food",
+      "Pantry shelves for everyday essentials",
+      "Seasonal and holiday hampers",
+      "Home delivery for seniors who can't travel"
+    ],
+    "cta": {
+      "label": "How the food bank works",
+      "to": "/food-bank"
+    }
+  },
+  "services": {
+    "kicker": "How we help",
+    "heading": "Care for every season of life",
+    "link": "All services"
+  },
+  "story": {
+    "quoteMark": "“",
+    "text": "Hope is not a feeling we wait for. It is something a community makes, one meal, one visit, one open door at a time.",
+    "attribution": "The Hope Arise way"
+  },
+  "gallery": {
+    "kicker": "Moments of hope",
+    "heading": "Life at Hope Arise",
+    "link": "View the gallery"
+  },
+  "invite": {
+    "heading": "Be part of someone's new beginning.",
+    "text": "Volunteer at the pantry, donate food or funds, or bring your organisation alongside us.",
+    "primary": {
+      "label": "Get involved",
+      "to": "/get-involved"
+    },
+    "secondary": {
+      "label": "I need help",
+      "to": "/get-help"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "kicker": "Services",
+    "title": "Practical help, given with heart.",
+    "text": "Food is where we begin, but rarely where we end. Here's how we support people through every season."
+  },
+  "items": [
+    {
+      "id": "food",
+      "icon": "ri-shopping-basket-2-line",
+      "title": "Food bank & pantry",
+      "text": "Groceries, fresh produce and essentials for individuals and families, plus seasonal and holiday hampers.",
+      "image": "https://images.pexels.com/photos/6995213/pexels-photo-6995213.jpeg",
+      "imageAlt": "Shelves of donated food in a community pantry",
+      "link": "/food-bank"
+    },
+    {
+      "id": "families",
+      "icon": "ri-parent-line",
+      "title": "Family support",
+      "text": "A listening ear, help with forms and applications, and referrals to the services a family needs.",
+      "image": "https://images.pexels.com/photos/5727738/pexels-photo-5727738.jpeg",
+      "imageAlt": "A smiling mother holding her child outdoors"
+    },
+    {
+      "id": "seniors",
+      "icon": "ri-user-heart-line",
+      "title": "Seniors outreach",
+      "text": "Friendly visits, check-in calls and grocery delivery for older adults living alone.",
+      "image": "https://images.pexels.com/photos/7345406/pexels-photo-7345406.jpeg",
+      "imageAlt": "A volunteer handing a grocery bag to an older man"
+    },
+    {
+      "id": "newcomers",
+      "icon": "ri-earth-line",
+      "title": "Newcomer welcome",
+      "text": "Help finding your way: settling in, finding services, and meeting a community that cares.",
+      "image": "https://images.pexels.com/photos/7174834/pexels-photo-7174834.jpeg",
+      "imageAlt": "A mother embracing her daughter at home"
+    },
+    {
+      "id": "essentials",
+      "icon": "ri-t-shirt-air-line",
+      "title": "Clothing & essentials",
+      "text": "Seasonal clothing, winter wear and hygiene essentials when they're needed most.",
+      "image": "https://images.pexels.com/photos/6591160/pexels-photo-6591160.jpeg",
+      "imageAlt": "A volunteer carrying a box of groceries and essentials"
+    },
+    {
+      "id": "wellness",
+      "icon": "ri-plant-line",
+      "title": "Community & wellness",
+      "text": "Community meals, gardening and gatherings that bring people out of isolation and into belonging.",
+      "image": "https://images.pexels.com/photos/4920267/pexels-photo-4920267.jpeg",
+      "imageAlt": "Two people tending plants in a community garden"
+    }
+  ],
+  "note": "Not sure which service you need? Contact us and we'll help you find the right door."
+}

@@ -1,0 +1,86 @@
+{
+  "note": "Photos shown are illustrative stock photos until our own photos are added.",
+  "albums": [
+    {
+      "slug": "food-bank-and-pantry",
+      "title": "Food bank & pantry",
+      "description": "Groceries, fresh produce and essentials, shared with care.",
+      "photos": [
+        {
+          "src": "https://images.pexels.com/photos/6590933/pexels-photo-6590933.jpeg",
+          "alt": "A box of fresh produce passed between hands"
+        },
+        {
+          "src": "https://images.pexels.com/photos/6995213/pexels-photo-6995213.jpeg",
+          "alt": "Pantry shelves with donated food"
+        },
+        {
+          "src": "https://images.pexels.com/photos/6591162/pexels-photo-6591162.jpeg",
+          "alt": "A grocery bag of vegetables handed over"
+        },
+        {
+          "src": "https://images.pexels.com/photos/6591161/pexels-photo-6591161.jpeg",
+          "alt": "A volunteer packing groceries"
+        },
+        {
+          "src": "https://images.pexels.com/photos/6591160/pexels-photo-6591160.jpeg",
+          "alt": "A volunteer holding a box of groceries"
+        }
+      ]
+    },
+    {
+      "slug": "seniors-and-families",
+      "title": "Seniors & families",
+      "description": "Visits, deliveries and family moments.",
+      "photos": [
+        {
+          "src": "https://images.pexels.com/photos/7345449/pexels-photo-7345449.jpeg",
+          "alt": "A volunteer visiting an older woman"
+        },
+        {
+          "src": "https://images.pexels.com/photos/7345406/pexels-photo-7345406.jpeg",
+          "alt": "A volunteer handing a bag to an older man"
+        },
+        {
+          "src": "https://images.pexels.com/photos/7345427/pexels-photo-7345427.jpeg",
+          "alt": "Groceries delivered to a door"
+        },
+        {
+          "src": "https://images.pexels.com/photos/7345416/pexels-photo-7345416.jpeg",
+          "alt": "An older woman receiving a package"
+        },
+        {
+          "src": "https://images.pexels.com/photos/7879723/pexels-photo-7879723.jpeg",
+          "alt": "A mother and daughter cheek to cheek"
+        },
+        {
+          "src": "https://images.pexels.com/photos/5727738/pexels-photo-5727738.jpeg",
+          "alt": "A mother holding her child"
+        }
+      ]
+    },
+    {
+      "slug": "community-life",
+      "title": "Community life",
+      "description": "Meals, gardens and gatherings.",
+      "photos": [
+        {
+          "src": "https://images.pexels.com/photos/10579215/pexels-photo-10579215.jpeg",
+          "alt": "Volunteers serving a warm meal"
+        },
+        {
+          "src": "https://images.pexels.com/photos/4920267/pexels-photo-4920267.jpeg",
+          "alt": "Neighbours tending a community garden"
+        },
+        {
+          "src": "https://images.pexels.com/photos/7174834/pexels-photo-7174834.jpeg",
+          "alt": "A loving embrace between mother and daughter"
+        },
+        {
+          "src": "https://images.pexels.com/photos/30311723/pexels-photo-30311723.jpeg",
+          "alt": "Sunrise over a misty field"
+        }
+      ]
+    }
+  ]
+}

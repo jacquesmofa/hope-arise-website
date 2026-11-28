@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "label": "About",
+      "to": "/about"
+    },
+    {
+      "label": "Services",
+      "to": "/services"
+    },
+    {
+      "label": "Food Bank",
+      "to": "/food-bank"
+    },
+    {
+      "label": "Gallery",
+      "to": "/gallery"
+    },
+    {
+      "label": "Contact",
+      "to": "/contact"
+    }
+  ],
+  "cta": {
+    "label": "Get involved",
+    "to": "/get-involved"
+  },
+  "help": {
+    "label": "Get help",
+    "to": "/get-help"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "hero": {
+    "kicker": "Get help",
+    "title": "You don't have to face this alone.",
+    "text": "If you need food, support or someone to talk to, here's where to start. If anyone is in danger, call 911."
+  },
+  "lines": [
+    {
+      "number": "911",
+      "title": "Emergency",
+      "text": "Police, fire or ambulance when someone is in danger.",
+      "href": "tel:911"
+    },
+    {
+      "number": "2-1-1",
+      "title": "Community services, 24/7",
+      "text": "Free and confidential help finding food banks, housing, mental health and newcomer services. Call or text 2-1-1, or visit 211.ca.",
+      "href": "tel:211"
+    },
+    {
+      "number": "9-8-8",
+      "title": "Suicide crisis helpline",
+      "text": "Call or text 9-8-8, any time of day or night.",
+      "href": "tel:988"
+    },
+    {
+      "number": "1-800-668-6868",
+      "title": "Kids Help Phone",
+      "text": "Young people can call 1-800-668-6868 or text CONNECT to 686868.",
+      "href": "tel:18006686868"
+    }
+  ],
+  "food": {
+    "heading": "Need food?",
+    "text": "Our food bank and pantry are here for you.",
+    "cta": {
+      "label": "Visit the food bank",
+      "to": "/food-bank"
+    }
+  },
+  "note": "Hope Arise Community Services is not an emergency service. In an emergency, always call 911."
+}

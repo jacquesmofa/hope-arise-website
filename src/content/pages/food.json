@@ -1,0 +1,84 @@
+{
+  "hero": {
+    "kicker": "Food bank & pantry",
+    "title": "Come as you are. Leave with enough.",
+    "text": "Our community food bank and pantry provide groceries, fresh produce and household essentials to anyone in our community facing a hard time.",
+    "image": "https://images.pexels.com/photos/6591162/pexels-photo-6591162.jpeg",
+    "imageAlt": "A paper grocery bag filled with fresh vegetables being handed over"
+  },
+  "receive": {
+    "heading": "What you'll receive",
+    "items": [
+      {
+        "icon": "ri-shopping-bag-3-line",
+        "title": "Grocery hamper",
+        "text": "Staples like rice, pasta, canned protein and cereal, with fresh produce when available."
+      },
+      {
+        "icon": "ri-leaf-line",
+        "title": "Fresh food",
+        "text": "Fruit, vegetables and bread from donations and local partners."
+      },
+      {
+        "icon": "ri-home-smile-line",
+        "title": "Pantry essentials",
+        "text": "Toiletries, baby items and household basics."
+      },
+      {
+        "icon": "ri-gift-2-line",
+        "title": "Seasonal hampers",
+        "text": "Special hampers for holidays and the winter months."
+      }
+    ]
+  },
+  "visit": {
+    "heading": "Your first visit",
+    "steps": [
+      {
+        "title": "Reach out",
+        "text": "Contact us or simply come by during pantry hours. Hours are posted here as soon as they're set."
+      },
+      {
+        "title": "A warm welcome",
+        "text": "A volunteer greets you and asks a few simple questions so we can help well."
+      },
+      {
+        "title": "Choose and go",
+        "text": "Receive your hamper and pick from the pantry shelves. Come back whenever you need us."
+      }
+    ],
+    "note": "Everything you share stays private. No one is turned away for lack of documents."
+  },
+  "seniors": {
+    "heading": "Can't come in?",
+    "text": "Seniors and people with limited mobility can ask for a grocery delivery to their door.",
+    "image": "https://images.pexels.com/photos/7345427/pexels-photo-7345427.jpeg",
+    "imageAlt": "A volunteer handing groceries to an older woman at her door"
+  },
+  "donate": {
+    "heading": "Most needed right now",
+    "items": [
+      "Canned fish, chicken and beans",
+      "Rice, pasta and oats",
+      "Cooking oil and spices",
+      "Baby food, diapers and formula",
+      "Toiletries and menstrual products",
+      "Warm socks, hats and gloves (winter)"
+    ],
+    "text": "Please make sure food is unopened and within its date. Contact us to arrange a drop-off or to host a food drive."
+  },
+  "photos": [
+    {
+      "src": "https://images.pexels.com/photos/6590933/pexels-photo-6590933.jpeg",
+      "alt": "A box of fresh produce passed between hands"
+    },
+    {
+      "src": "https://images.pexels.com/photos/6995213/pexels-photo-6995213.jpeg",
+      "alt": "Pantry shelves with donated food"
+    },
+    {
+      "src": "https://images.pexels.com/photos/6591161/pexels-photo-6591161.jpeg",
+      "alt": "A volunteer packing groceries"
+    }
+  ]
+}

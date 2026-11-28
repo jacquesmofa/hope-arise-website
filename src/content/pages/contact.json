@@ -1,0 +1,37 @@
+{
+  "hero": {
+    "kicker": "Contact",
+    "title": "We'd love to hear from you.",
+    "text": "Questions about the food bank, our services, volunteering or partnerships: reach out any time."
+  },
+  "direct": {
+    "heading": "Reach us",
+    "phone": "Call",
+    "email": "Email",
+    "address": "Visit",
+    "hours": "Hours",
+    "map": "Open in Google Maps",
+    "none": "Our phone line and inbox are being set up and will appear here very soon. If you need help today, the services on our Get Help page answer 24/7."
+  },
+  "form": {
+    "heading": "Send us a message",
+    "subjectLabel": "About",
+    "subjects": [
+      "Food bank",
+      "Our services",
+      "Volunteering",
+      "Donations",
+      "Partnership",
+      "Something else"
+    ],
+    "name": "Your name",
+    "email": "Email",
+    "phone": "Phone (optional)",
+    "message": "Message",
+    "send": "Send message",
+    "sending": "Sending…",
+    "sent": "Thank you for your message. We'll reply soon.",
+    "sentEmailApp": "Your email app has opened with your message. Press send there to finish.",
+    "unavailable": "Online messages open very soon."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Hope Arise Community Services",
+  "short": "Hope Arise",
+  "tagline": "Food, care and a fresh start for families, seniors and newcomers",
+  "contact": {
+    "email": "",
+    "phone": "",
+    "address": "",
+    "mapUrl": "",
+    "hours": ""
+  },
+  "socials": [
+    {
+      "label": "Facebook",
+      "url": "",
+      "icon": "ri-facebook-circle-fill"
+    },
+    {
+      "label": "Instagram",
+      "url": "",
+      "icon": "ri-instagram-line"
+    },
+    {
+      "label": "YouTube",
+      "url": "",
+      "icon": "ri-youtube-fill"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "",
+      "icon": "ri-linkedin-box-fill"
+    }
+  ],
+  "forms": {
+    "web3formsKey": ""
+  },
+  "donate": {
+    "heading": "Help someone rise",
+    "text": "Your gift fills grocery bags, keeps the pantry stocked through winter and opens doors to support for families who are starting over.",
+    "link": "",
+    "linkLabel": "Donate online",
+    "fallback": "Online giving is being set up. To give food, essentials or funds now, please contact us."
+  },
+  "subline": "Community Services"
+}

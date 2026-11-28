@@ -1,0 +1,52 @@
+{
+  "hero": {
+    "kicker": "Get involved",
+    "title": "Hope grows when we share it.",
+    "text": "There are many ways to help someone rise. Find the one that fits you.",
+    "image": "https://images.pexels.com/photos/7345416/pexels-photo-7345416.jpeg",
+    "imageAlt": "An older woman smiling as she receives a donation package"
+  },
+  "ways": [
+    {
+      "icon": "ri-hand-heart-line",
+      "title": "Volunteer",
+      "text": "Sort donations, greet visitors at the pantry, deliver groceries to seniors or help at community meals."
+    },
+    {
+      "icon": "ri-shopping-cart-2-line",
+      "title": "Donate food",
+      "text": "Bring non-perishables and essentials, or run a food drive at your school, workplace or place of worship."
+    },
+    {
+      "icon": "ri-heart-3-line",
+      "title": "Give",
+      "text": "Funds let us buy fresh food and exactly what families need."
+    },
+    {
+      "icon": "ri-shake-hands-line",
+      "title": "Partner",
+      "text": "Businesses, faith communities, schools and agencies: let's build something together."
+    }
+  ],
+  "form": {
+    "heading": "Let's talk",
+    "text": "Tell us how you'd like to help and we'll be in touch.",
+    "interestLabel": "I'd like to",
+    "interests": [
+      "Volunteer",
+      "Donate food",
+      "Give funds",
+      "Partner with you",
+      "Something else"
+    ],
+    "name": "Your name",
+    "email": "Email",
+    "phone": "Phone (optional)",
+    "message": "Message",
+    "send": "Send",
+    "sending": "Sending…",
+    "sent": "Thank you! We'll be in touch soon.",
+    "sentEmailApp": "Your email app has opened with your message. Press send there to finish.",
+    "unavailable": "Online sign-up opens very soon. Thank you for your patience."
+  }
+}
