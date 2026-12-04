@@ -17,3 +17,6 @@ Everything on the site that still needs the client's real information. Nothing b
 
 ## Stock photos used (Pexels, free licence)
 Search the content files for `images.pexels.com` to find each one. Replace them in the editor (Pages CMS or /admin): pick the photo field, upload the real photo, save.
+
+## Programs (3 Dec 2026)
+Nine programs named in Hope Arise's own style (see the studio's "Program names by organization" doc): Daybreak Pantry, Hearth Family Support, Morning Star Mentorship (new), She Arises (new), Golden Hour Seniors, New Dawn Welcome, Breathe Again Wellness, Sunrise Culture Nights (new), Hope Closet. Confirm leads and schedules for the new ones before promoting dates.

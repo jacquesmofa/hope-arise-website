@@ -8,7 +8,7 @@
     {
       "id": "food",
       "icon": "ri-shopping-basket-2-line",
-      "title": "Food bank & pantry",
+      "title": "Daybreak Pantry",
       "text": "Groceries, fresh produce and essentials for individuals and families, plus seasonal and holiday hampers.",
       "image": "https://images.pexels.com/photos/6995213/pexels-photo-6995213.jpeg",
       "imageAlt": "Shelves of donated food in a community pantry",
@@ -17,15 +17,31 @@
     {
       "id": "families",
       "icon": "ri-parent-line",
-      "title": "Family support",
+      "title": "Hearth Family Support",
       "text": "A listening ear, help with forms and applications, and referrals to the services a family needs.",
       "image": "https://images.pexels.com/photos/5727738/pexels-photo-5727738.jpeg",
       "imageAlt": "A smiling mother holding her child outdoors"
     },
     {
+      "id": "youth",
+      "icon": "ri-star-smile-line",
+      "title": "Morning Star Mentorship",
+      "text": "Caring mentors, homework help and a place to belong for young people finding their way.",
+      "image": "https://images.pexels.com/photos/7692637/pexels-photo-7692637.jpeg",
+      "imageAlt": "A teacher helping two teenage girls with their schoolwork at a table"
+    },
+    {
+      "id": "women",
+      "icon": "ri-women-line",
+      "title": "She Arises",
+      "text": "Confidence, skills and enterprise for women: workshops, mentoring and support to start or grow a small business.",
+      "image": "https://images.pexels.com/photos/8483474/pexels-photo-8483474.jpeg",
+      "imageAlt": "Three women working together in a bright fashion studio"
+    },
+    {
       "id": "seniors",
       "icon": "ri-user-heart-line",
-      "title": "Seniors outreach",
+      "title": "Golden Hour Seniors",
       "text": "Friendly visits, check-in calls and grocery delivery for older adults living alone.",
       "image": "https://images.pexels.com/photos/7345406/pexels-photo-7345406.jpeg",
       "imageAlt": "A volunteer handing a grocery bag to an older man"
@@ -33,26 +49,34 @@
     {
       "id": "newcomers",
       "icon": "ri-earth-line",
-      "title": "Newcomer welcome",
+      "title": "New Dawn Welcome",
       "text": "Help finding your way: settling in, finding services, and meeting a community that cares.",
       "image": "https://images.pexels.com/photos/7174834/pexels-photo-7174834.jpeg",
       "imageAlt": "A mother embracing her daughter at home"
     },
     {
+      "id": "wellness",
+      "icon": "ri-mental-health-line",
+      "title": "Breathe Again Wellness",
+      "text": "Wellness circles, quiet conversations and community gardening that lift people out of isolation and back into belonging.",
+      "image": "https://images.pexels.com/photos/4920267/pexels-photo-4920267.jpeg",
+      "imageAlt": "Two people tending plants in a community garden"
+    },
+    {
+      "id": "culture",
+      "icon": "ri-music-2-line",
+      "title": "Sunrise Culture Nights",
+      "text": "Food, music and stories from the many cultures in our community, shared around one table.",
+      "image": "https://images.pexels.com/photos/7220804/pexels-photo-7220804.jpeg",
+      "imageAlt": "Friends of different backgrounds sharing a festive meal together"
+    },
+    {
       "id": "essentials",
       "icon": "ri-t-shirt-air-line",
-      "title": "Clothing & essentials",
+      "title": "Hope Closet",
       "text": "Seasonal clothing, winter wear and hygiene essentials when they're needed most.",
       "image": "https://images.pexels.com/photos/6591160/pexels-photo-6591160.jpeg",
       "imageAlt": "A volunteer carrying a box of groceries and essentials"
-    },
-    {
-      "id": "wellness",
-      "icon": "ri-plant-line",
-      "title": "Community & wellness",
-      "text": "Community meals, gardening and gatherings that bring people out of isolation and into belonging.",
-      "image": "https://images.pexels.com/photos/4920267/pexels-photo-4920267.jpeg",
-      "imageAlt": "Two people tending plants in a community garden"
     }
   ],
   "note": "Not sure which service you need? Contact us and we'll help you find the right door."
