@@ -155,7 +155,7 @@ function GalleryRow() {
             </li>
           ))}
         </ul>
-        <p className="mt-5 text-xs text-bark">{gallery.note}</p>
+        {gallery.note && <p className="mt-5 text-xs text-bark">{gallery.note}</p>}
       </div>
     </section>
   );
