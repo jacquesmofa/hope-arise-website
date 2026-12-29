@@ -3,7 +3,7 @@
     "kicker": "Daybreak Pantry",
     "title": "Come as you are. Leave with enough.",
     "text": "Our community food bank and pantry provide groceries, fresh produce and household essentials to anyone in our community facing a hard time.",
-    "image": "https://images.pexels.com/photos/6591162/pexels-photo-6591162.jpeg",
+    "image": "/media/photos/stock-6591162.webp",
     "imageAlt": "A paper grocery bag filled with fresh vegetables being handed over"
   },
   "receive": {
@@ -52,7 +52,7 @@
   "seniors": {
     "heading": "Can't come in?",
     "text": "Seniors and people with limited mobility can ask for a grocery delivery to their door.",
-    "image": "https://images.pexels.com/photos/8124412/pexels-photo-8124412.jpeg",
+    "image": "/media/photos/stock-8124412.webp",
     "imageAlt": "A Black senior smiling at home"
   },
   "donate": {
@@ -69,15 +69,15 @@
   },
   "photos": [
     {
-      "src": "https://images.pexels.com/photos/6590933/pexels-photo-6590933.jpeg",
+      "src": "/media/photos/stock-6590933.webp",
       "alt": "A box of fresh produce passed between hands"
     },
     {
-      "src": "https://images.pexels.com/photos/6995213/pexels-photo-6995213.jpeg",
+      "src": "/media/photos/stock-6995213.webp",
       "alt": "Pantry shelves with donated food"
     },
     {
-      "src": "https://images.pexels.com/photos/6591161/pexels-photo-6591161.jpeg",
+      "src": "/media/photos/stock-6591161.webp",
       "alt": "A volunteer packing groceries"
     }
   ]

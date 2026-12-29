@@ -10,7 +10,7 @@
       "icon": "ri-shopping-basket-2-line",
       "title": "Daybreak Pantry",
       "text": "Groceries, fresh produce and essentials for individuals and families, plus seasonal and holiday hampers.",
-      "image": "https://images.pexels.com/photos/6995213/pexels-photo-6995213.jpeg",
+      "image": "/media/photos/stock-6995213.webp",
       "imageAlt": "Shelves of donated food in a community pantry",
       "link": "/food-bank"
     },
@@ -19,7 +19,7 @@
       "icon": "ri-parent-line",
       "title": "Hearth Family Support",
       "text": "A listening ear, help with forms and applications, and referrals to the services a family needs.",
-      "image": "https://images.pexels.com/photos/5727738/pexels-photo-5727738.jpeg",
+      "image": "/media/photos/stock-5727738.webp",
       "imageAlt": "A smiling mother holding her child outdoors"
     },
     {
@@ -27,7 +27,7 @@
       "icon": "ri-star-smile-line",
       "title": "Morning Star Mentorship",
       "text": "Caring mentors, homework help and a place to belong for young people finding their way.",
-      "image": "https://images.pexels.com/photos/8472987/pexels-photo-8472987.jpeg",
+      "image": "/media/photos/stock-8472987.webp",
       "imageAlt": "Black students studying together with a mentor"
     },
     {
@@ -35,7 +35,7 @@
       "icon": "ri-women-line",
       "title": "She Arises",
       "text": "Confidence, skills and enterprise for women: workshops, mentoring and support to start or grow a small business.",
-      "image": "https://images.pexels.com/photos/9850415/pexels-photo-9850415.jpeg",
+      "image": "/media/photos/stock-9850415.webp",
       "imageAlt": "Two Black women working on a creative project"
     },
     {
@@ -43,7 +43,7 @@
       "icon": "ri-user-heart-line",
       "title": "Golden Hour Seniors",
       "text": "Friendly visits, check-in calls and grocery delivery for older adults living alone.",
-      "image": "https://images.pexels.com/photos/7551650/pexels-photo-7551650.jpeg",
+      "image": "/media/photos/stock-7551650.webp",
       "imageAlt": "A caregiver spending time with a Black senior"
     },
     {
@@ -51,7 +51,7 @@
       "icon": "ri-earth-line",
       "title": "New Dawn Welcome",
       "text": "Help finding your way: settling in, finding services, and meeting a community that cares.",
-      "image": "https://images.pexels.com/photos/7174834/pexels-photo-7174834.jpeg",
+      "image": "/media/photos/stock-7174834.webp",
       "imageAlt": "A mother embracing her daughter at home"
     },
     {
@@ -59,7 +59,7 @@
       "icon": "ri-mental-health-line",
       "title": "Breathe Again Wellness",
       "text": "Wellness circles, quiet conversations and community gardening that lift people out of isolation and back into belonging.",
-      "image": "https://images.pexels.com/photos/4920267/pexels-photo-4920267.jpeg",
+      "image": "/media/photos/stock-4920267.webp",
       "imageAlt": "Two people tending plants in a community garden"
     },
     {
@@ -67,7 +67,7 @@
       "icon": "ri-music-2-line",
       "title": "Sunrise Culture Nights",
       "text": "Food, music and stories from the many cultures in our community, shared around one table.",
-      "image": "https://images.pexels.com/photos/4262184/pexels-photo-4262184.jpeg",
+      "image": "/media/photos/stock-4262184.webp",
       "imageAlt": "A Black family sharing a meal together"
     },
     {
@@ -75,7 +75,7 @@
       "icon": "ri-t-shirt-air-line",
       "title": "Hope Closet",
       "text": "Seasonal clothing, winter wear and hygiene essentials when they're needed most.",
-      "image": "https://images.pexels.com/photos/6591160/pexels-photo-6591160.jpeg",
+      "image": "/media/photos/stock-6591160.webp",
       "imageAlt": "A volunteer carrying a box of groceries and essentials"
     }
   ],

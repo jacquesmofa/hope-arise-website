@@ -4,7 +4,7 @@
     "short": "Hope Arise",
     "url": "https://hopearisecommunityservices.com",
     "description": "Hope Arise Community Services offers a community food bank and pantry, family support, seniors outreach and a warm welcome for newcomers.",
-    "image": "https://images.pexels.com/photos/7879723/pexels-photo-7879723.jpeg",
+    "image": "/media/photos/stock-7879723.webp",
     "imageAlt": "A smiling mother and daughter",
     "locale": "en_CA"
   },
@@ -18,28 +18,28 @@
       "path": "/about",
       "title": "About Us | Hope Arise Community Services",
       "description": "Our story, mission, vision and values: meeting urgent needs with dignity and walking with people toward lasting stability through food, care and community.",
-      "image": "https://images.pexels.com/photos/14346824/pexels-photo-14346824.jpeg",
+      "image": "/media/photos/stock-14346824.webp",
       "imageAlt": "A caregiver spending time with a Black senior"
     },
     {
       "path": "/services",
       "title": "Our Services | Hope Arise Community Services",
       "description": "Food bank and pantry, family support, seniors outreach, newcomer welcome, clothing and essentials, and community wellness: practical help given with heart.",
-      "image": "https://images.pexels.com/photos/6995213/pexels-photo-6995213.jpeg",
+      "image": "/media/photos/stock-6995213.webp",
       "imageAlt": "Pantry shelves with donated food"
     },
     {
       "path": "/food-bank",
       "title": "Daybreak Pantry: Community Food Bank | Hope Arise",
       "description": "Groceries, fresh produce, essentials and seasonal hampers for individuals and families, with delivery for seniors. What to expect and what to donate.",
-      "image": "https://images.pexels.com/photos/6591162/pexels-photo-6591162.jpeg",
+      "image": "/media/photos/stock-6591162.webp",
       "imageAlt": "A grocery bag of vegetables handed over"
     },
     {
       "path": "/get-involved",
       "title": "Volunteer, Donate or Partner | Hope Arise",
       "description": "Volunteer at the pantry, deliver groceries to seniors, donate food or funds, or partner with Hope Arise Community Services to help neighbours rise.",
-      "image": "https://images.pexels.com/photos/7983611/pexels-photo-7983611.jpeg",
+      "image": "/media/photos/stock-7983611.webp",
       "imageAlt": "A Black senior smiling at home"
     },
     {
